@@ -1,0 +1,11 @@
+{
+    "name": "MarketingSite",
+    "alias": "marketingsite",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\MarketingSite\\Providers\\MarketingSiteServiceProvider"
+    ],
+    "files": []
+}
