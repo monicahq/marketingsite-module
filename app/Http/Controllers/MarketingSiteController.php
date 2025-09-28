@@ -3,15 +3,16 @@
 namespace Modules\MarketingSite\Http\Controllers;
 
 use App\Http\Controllers\Controller;
-use Illuminate\Http\Request;
+use Modules\MarketingSite\Http\Helper;
+use Illuminate\Support\Str;
 
 class MarketingSiteController extends Controller
 {
-    /**
-     * Display a listing of the resource.
-     */
     public function index()
     {
-        return view('marketingsite::index');
+        $policyFile = Helper::localizedMarkdownPath('home.md');
+
+        return view('marketingsite::index')
+            ->with('markdown', Str::markdown(file_get_contents($policyFile)));
     }
 }
