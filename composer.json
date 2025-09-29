@@ -31,5 +31,8 @@
         "psr-4": {
             "Modules\\MarketingSite\\Tests\\": "tests/"
         }
+    },
+    "require": {
+        "laravel/framework": "^12.0"
     }
 }
