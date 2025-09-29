@@ -1,5 +1,3 @@
 <x-marketingsite::layouts.master>
-@php
-    print $markdown;
-@endphp
+  {!! $markdown !!}
 </x-marketingsite::layouts.master>
